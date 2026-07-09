@@ -31,7 +31,7 @@ def is_peace(landmarks):
     )
 
 #open camera
-cap = cv2.VideoCapture(0)
+cap = cv2.VideoCapture(1)
 
 while True:
 
